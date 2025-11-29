@@ -1,3 +1,7 @@
+// Problem: 2167A. Squares?
+// Rating: 800
+// Link: https://codeforces.com/problemset/problem/2167/A
+
 import java.util.*;
 public class Main 
 {
